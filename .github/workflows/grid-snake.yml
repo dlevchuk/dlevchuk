@@ -10,6 +10,12 @@ on:
   # allows to manually run the job at any time
   workflow_dispatch:
 
+
+concurrency:
+  group: snake
+  cancel-in-progress: true 
+
+
 jobs:
   generate:
     runs-on: ubuntu-latest
